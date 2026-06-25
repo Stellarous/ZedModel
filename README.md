@@ -1,3 +1,16 @@
+# General notes on python projects (work flow):
+1. Create root directory
+2. Create `README.md` file.
+3. Initialize Git using `git init`.
+4. Create a `.gitignore` file.
+5. set up python environment using `venv`.
+6. Activate environment every time a terminal session starts.
+7. IMPORTANT: mention env files name in `.gitignore`.
+8. Set up the structure of the modilar project.
+9. Download python dependencies and `freeze > requirements.txt`.
+10. Git add and Git commit everything -except venv.
+
+
 ## Python CLARION project structure:
 
 ```text
