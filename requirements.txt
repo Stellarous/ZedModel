@@ -1,3 +1,0 @@
-pyClarion @ git+https://github.com/cmekik/pyClarion.git
-numpy
-matplotlib # for later visualization
